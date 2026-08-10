@@ -17,7 +17,7 @@ N.E.K.O 桌面端的 RVC 歌声合成插件。配合独立运行的 RVC Studio�
 | 端            | 项目                                                              | 职责                        |
 | ------------ | --------------------------------------------------------------- | ------------------------- |
 | **A 端**（本仓库） | `n.e.k.o_plugin_rvc_singer`                                     | NEKO 桌面端插件，负责上下文、对话、UI 浮窗 |
-| **B 端**      | [NEKO\_rvcsinger-B](https://github.com/HMUG12/NEKO_rvcsinger-B) | RVC Studio 桌面程序，负责实际音频处理  |
+| **B 端**      | https://www.ilanzou.com/s/tBjlgKlF| RVC Studio 桌面程序，负责实际音频处理  |
 
 > **A 端不直接处理音频**，所有 RVC / UVR5 推理都委托给 B 端；A 端只负责调度、UI、数据推送、健康检查、缓存与错误恢复。
 
