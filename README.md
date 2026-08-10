@@ -118,7 +118,7 @@ UVR5 模型（MDX-Net / Demucs / VR Arch）自动分离人声与伴奏；RVC 模
 
 1. **安装 B 端 RVC Studio**
 
-   从 [NEKO\_rvcsinger-B Releases](https://github.com/HMUG12/NEKO_rvcsinger-B/releases) 下载最新版本，用 7-Zip 解压到任意目录（如 `E:\RVCStudio\`）。
+   从https://www.ilanzou.com/s/tBjlgKlF) 下载最新版本，用 7-Zip 解压到任意目录（如 `E:\RVCStudio\`）。
 2. **配置 B 端**
    ```bash
    # 首次启动：初始化 PyTorch + RVC 库（2-5 分钟）
